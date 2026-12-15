@@ -2,7 +2,7 @@
 
 Most tokenizers are built around English, so a language like Gĩkũyũ can end up with long token sequences and awkward handling of letters such as ĩ and ũ. This project asks a simple question: **if I train the same small language model on the same Gĩkũyũ text and change only the tokenizer, how much does the model's quality change?**
 
-I compared a character-level tokenizer with byte-level BPE tokenizers at three vocabulary sizes (1k, 4k, 8k). It grew out of my [Gĩkũyũ small language model](https://github.com/Joy-Kimani/gikuyu-slm-results.git) project, where I used a 2k BPE tokenizer without testing the alternatives.
+I compared a character-level tokenizer with byte-level BPE tokenizers at three vocabulary sizes (1k, 4k, 8k). It grew out of my [Gĩkũyũ small language model](https://github.com/Joy-Kimani/gikuyu-slm-results) project, where I used a 2k BPE tokenizer without testing the alternatives.
 
 ## Result
 
@@ -59,6 +59,7 @@ What I take from it:
 02_training.ipynb     train the 50M model with one tokenizer (change tok_name, run, repeat)
 03_results.ipynb      join the tables and make the charts
 figures/              charts used in this README
+final_results.csv     the table above
 ```
 
 ## How to run
@@ -71,4 +72,4 @@ The notebooks are written for Google Colab with data on Google Drive.
 
 ## Data
 
-The training text is Gĩkũyũ transcripts from the [African Next Voices](#) dataset (Anv-ke/kikuyu). The data and the trained models are not included in this repository.
+The training text is Gĩkũyũ transcripts from the [African Next Voices](https://huggingface.co/datasets/Anv-ke/kikuyu) dataset (Anv-ke/kikuyu). The data and the trained models are not included in this repository..
