@@ -15,7 +15,7 @@ Every run used the same 50M-parameter GPT-style model, the same text, the same t
 | BPE 4k | 4,000 | 4.42 | 46.9 | 116 | 1100 | 1.291 | 17.3 | 1.89 |
 | BPE 8k | 8,000 | 4.90 | 49.5 | 104 | 1150 | 1.296 | 18.1 | 2.00 |
 
-![Validation bits per byte](figures/val_bpb.png)
+![Validation bits per byte](figures/figures/val_bpb.png)
 
 What I take from it:
 
@@ -24,9 +24,9 @@ What I take from it:
 - **The best score costs more.** The character model took about 3x longer to train and used about 2x the memory of BPE 4k. Its sequences are about 3.9x longer than BPE 4k on the same text (281,671 vs 71,365 validation tokens), so it will also be slower at generation time.
 - **A plausible reason** (a guess, not something I tested): with only about 11 MB of text, a character model can learn spelling patterns directly, while BPE spends capacity on rare multi-character tokens that have few examples.
 
-![Compression vs score](figures/compression_vs_bpb.png)
-![Cost vs score](figures/cost_vs_bpb.png)
-![Learning curves](figures/learning_curves.png)
+![Compression vs score](figures/figures/compression_vs_bpb.png)
+![Cost vs score](figures/figures/cost_vs_bpb.png)
+![Learning curves](figures/figures/learning_curves.png)
 
 ## How the comparison was kept fair
 
